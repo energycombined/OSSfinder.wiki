@@ -1,0 +1,30 @@
+LFenergy landscape: 
+https://landscape.lfenergy.org/
+
+Climate/Environmental Science
+
+Energy Systems
+* solar systems
+* wind energy 
+* battery systems 
+* hydrogen 
+* distribution and transmission electricity networks
+* hydro energy 
+* geothermal energy 
+
+* energy hubs 
+** energy forecasting 
+** home automation 
+** internet of things 
+
+* home and building energy systems 
+** energy forecasting 
+** home automation 
+** internet of things 
+
+Earth sciences 
+
+Electric Mobility 
+* EV charging 
+** AC charging protocols 
+
